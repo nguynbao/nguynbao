@@ -1,0 +1,77 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="0.5" stop-color="#F0FDFA"/>
+      <stop offset="1" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="shadow" x="-40" y="-40" width="1280" height="500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+
+  <circle cx="106" cy="86" r="64" fill="#FDBA74" fill-opacity="0.25"/>
+  <circle cx="1112" cy="74" r="52" fill="#5EEAD4" fill-opacity="0.22"/>
+  <circle cx="1040" cy="330" r="70" fill="#93C5FD" fill-opacity="0.25"/>
+  <path d="M0 336C124 282 214 262 330 290C442 318 522 380 662 376C794 373 884 311 1016 293C1096 282 1152 290 1200 314V420H0V336Z" fill="#FFFFFF" fill-opacity="0.58"/>
+
+  <g opacity="0.9">
+    <rect x="72" y="88" width="128" height="42" rx="21" fill="#FFFFFF"/>
+    <circle cx="102" cy="109" r="8" fill="#14B8A6"/>
+    <text x="120" y="115" fill="#0F172A" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">MOBILE</text>
+  </g>
+
+  <text x="72" y="184" fill="#0F172A" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="0.5">MOBILE DEVELOPER</text>
+  <text x="72" y="232" fill="#334155" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Flutter • Kotlin • Swift • Product-ready apps</text>
+  <text x="72" y="276" fill="#475569" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">Building fast, clean, and user-focused experiences for Android and iOS.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="730" y="48" width="180" height="324" rx="28" fill="#FFFFFF"/>
+    <rect x="744" y="64" width="152" height="294" rx="22" fill="url(#panel)"/>
+    <rect x="792" y="76" width="56" height="8" rx="4" fill="#334155"/>
+    <rect x="762" y="112" width="116" height="98" rx="20" fill="url(#teal)"/>
+    <circle cx="797" cy="147" r="20" fill="#CCFBF1" fill-opacity="0.18"/>
+    <rect x="775" y="171" width="72" height="10" rx="5" fill="#E6FFFB" fill-opacity="0.92"/>
+    <rect x="775" y="188" width="90" height="8" rx="4" fill="#CCFBF1" fill-opacity="0.78"/>
+    <rect x="762" y="228" width="116" height="14" rx="7" fill="#1E293B"/>
+    <rect x="762" y="251" width="86" height="14" rx="7" fill="#334155"/>
+    <rect x="762" y="280" width="52" height="52" rx="16" fill="#0EA5E9"/>
+    <rect x="826" y="280" width="52" height="52" rx="16" fill="#FB923C"/>
+
+    <rect x="904" y="92" width="200" height="244" rx="28" fill="#FFFFFF"/>
+    <rect x="918" y="108" width="172" height="214" rx="22" fill="#FFFFFF"/>
+    <rect x="938" y="132" width="132" height="24" rx="12" fill="#E2E8F0"/>
+    <rect x="938" y="170" width="72" height="72" rx="22" fill="url(#orange)"/>
+    <rect x="1022" y="170" width="48" height="72" rx="18" fill="url(#blue)"/>
+    <rect x="938" y="258" width="132" height="14" rx="7" fill="#0F172A"/>
+    <rect x="938" y="282" width="98" height="12" rx="6" fill="#94A3B8"/>
+    <rect x="938" y="302" width="84" height="12" rx="6" fill="#CBD5E1"/>
+  </g>
+
+  <g>
+    <rect x="80" y="316" width="142" height="48" rx="24" fill="#0F172A"/>
+    <text x="116" y="346" fill="#F8FAFC" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">UI / UX</text>
+    <rect x="238" y="316" width="162" height="48" rx="24" fill="#FFFFFF"/>
+    <text x="275" y="346" fill="#0F766E" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">API &amp; Data</text>
+    <rect x="416" y="316" width="170" height="48" rx="24" fill="#FFFFFF"/>
+    <text x="452" y="346" fill="#EA580C" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Release Flow</text>
+  </g>
+</svg>
