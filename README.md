@@ -1,16 +1,28 @@
-# Hi there, I'm Nguyen Ngoc Bao 👋
+# Hi there 👋, my name is Bảo
 
-- 🎓 Final year student at **Vietnam Aviation Academy**
-- 💻 Fullstack & Mobile Developer (Specializing in **Flutter & Dart**)
-- 🛠️ Currently working on **IoT (ESP32-S3)** and **Data Mining** projects
-- 📧 Contact me: [Email của bạn]
+I'm a **Mobile Developer** and **Final Year Student** at Vietnam Aviation Academy.
 
-### 🛠 Languages and Tools:
+![Banner](https://via.placeholder.com/1000x300?text=NGUYEN+NGOC+BAO+-+MOBILE+DEVELOPER)
+
+I make projects just for fun, training my skills...
+
+### Skills:
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) 
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
+
+### Connect with me:
+<a href="https://facebook.com/your-id">
+  <img src="https://raw.githubusercontent.com/rahultk31/rahultk31/master/assets/facebook.svg" width="30" />
+</a>
+<a href="https://instagram.com/your-id">
+  <img src="https://raw.githubusercontent.com/rahultk31/rahultk31/master/assets/instagram.svg" width="30" />
+</a>
+
+### My GitHub Stats:
 <p align="left">
-  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nguynbao&show_icons=true&theme=radical" />
 </p>
 
-### 📊 GitHub Stats:
-![Bao's GitHub stats](https://github-readme-stats.vercel.app/api?username=nguynbao&show_icons=true&theme=dark)
+Thanks for stopping by!
