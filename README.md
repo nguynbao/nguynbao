@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://nguyen-ngoc-bao.vercel.app/">
-    <img src="./assets/hero-banner.jpg" alt="Nguyễn Ngọc Bảo — Software Engineer · Flutter, Web & AI Automation" width="100%" />
+    <img src="./assets/profile-banner-2026.jpg" alt="Nguyễn Ngọc Bảo — Software Engineer · Flutter, Web & AI Automation" width="100%" />
   </a>
 
   <br /><br />
