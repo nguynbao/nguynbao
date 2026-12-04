@@ -5,8 +5,8 @@
   <h3>Software Engineer Trainee · Flutter, Web & AI Automation</h3>
   <p><em>Building real products, not just code — Da Nang, Vietnam</em></p>
 
-  <a href="https://github.com/nguynbao/My-portfolio">
-    <img src="https://img.shields.io/badge/Interactive_Portfolio-My--portfolio-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" />
+  <a href="https://nguyen-ngoc-bao.vercel.app/">
+    <img src="https://img.shields.io/badge/Interactive_Portfolio-nguyen--ngoc--bao.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:baonguyendng123@gmail.com">
     <img src="https://img.shields.io/badge/Email-baonguyendng123@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -69,5 +69,5 @@ Software Engineer Trainee (**Flutter, Web & AI Automation**) who focuses on ship
 </p>
 
 <div align="center">
-  <sub>✨ Check out my interactive storytelling portfolio at <a href="https://github.com/nguynbao/My-portfolio">nguynbao/My-portfolio</a></sub>
+  <sub>✨ Check out my interactive storytelling portfolio at <a href="https://nguyen-ngoc-bao.vercel.app/">nguyen-ngoc-bao.vercel.app</a></sub>
 </div>
