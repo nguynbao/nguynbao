@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./assets/hero-banner.jpg" alt="Nguyễn Ngọc Bảo — Software Engineer Trainee" width="100%" />
+  <a href="https://nguyen-ngoc-bao.vercel.app/">
+    <img src="./assets/hero-banner.jpg" alt="Nguyễn Ngọc Bảo — Software Engineer · Flutter, Web & AI Automation" width="100%" />
+  </a>
 
-  <h1>Nguyễn Ngọc Bảo</h1>
-  <h3>Software Engineer Trainee · Flutter, Web & AI Automation</h3>
-  <p><em>Building real products, not just code — Da Nang, Vietnam</em></p>
+  <br /><br />
 
   <a href="https://nguyen-ngoc-bao.vercel.app/">
     <img src="https://img.shields.io/badge/Interactive_Portfolio-nguyen--ngoc--bao.vercel.app-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
