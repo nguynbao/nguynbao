@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Nguyễn Ngọc Bảo — Software Engineer Trainee" width="100%" />
+  <img src="./assets/hero-banner.jpg" alt="Nguyễn Ngọc Bảo — Software Engineer Trainee" width="100%" />
 
-  <br /><br />
+  <h1>Nguyễn Ngọc Bảo</h1>
+  <h3>Software Engineer Trainee · Flutter, Web & AI Automation</h3>
+  <p><em>Building real products, not just code — Da Nang, Vietnam</em></p>
 
   <a href="https://github.com/nguynbao/My-portfolio">
     <img src="https://img.shields.io/badge/Interactive_Portfolio-My--portfolio-0284C7?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" />
